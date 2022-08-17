@@ -1,0 +1,162 @@
+* 
+{
+    box-sizing: content-box;
+}
+.navbar 
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;   
+    border-bottom: black;
+    border-width: 4px;
+    border-bottom-style: solid;
+}
+.navbar li 
+{
+    text-decoration: none;
+    list-style: none;
+    font-weight: bold;
+    font-style: normal;
+}
+#title
+{
+    text-align: center;
+}
+html
+{
+    background-color: #F4EBBE;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+body
+{
+    display: grid;
+    grid-template-areas:
+    "top top top"
+    "top-image form facts"
+    "pop-culture pop-culture unpop-culture"
+    "opinion opinion opinion"
+    "legal legal legal";
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 25px;
+}
+header
+{
+    grid-area: top;
+}
+.facts
+{
+    grid-area: facts;
+}
+.form
+{
+    grid-area: form;
+    border:black;
+    border-width: 5px;
+    border-style: solid;
+    align-self: center;
+    background-color: white;
+}
+.pop-culture
+{
+    grid-area: pop-culture;
+}
+.unpop-culture
+{
+    grid-area: unpop-culture;
+}
+.opinion
+{
+    grid-area: opinion;
+    display: grid;
+    grid-template-areas:
+    "top top top"
+    "quote quote img"
+    "bio bio bio"
+    "jester jester jester";
+}
+.monty
+{
+    grid-area: img;
+    border: black;
+    border-style: solid;
+    border-width: .25rem;
+    border-radius: .25rem;
+    height: 200px;
+    width: 300px;
+}
+div.quote
+{
+    grid-area: quote;
+}
+
+.legal
+{
+    grid-area: legal;
+    text-align: center;
+}
+.jester
+{
+    text-align: center;
+    grid-area: top;
+    border-top-style: solid;
+    border-top-color: black;
+    border-bottom-style: solid;
+    border-bottom-color: black;
+    border-bottom-width: 2px;
+
+}
+.evil
+{
+    text-align: center;
+}
+.bunny
+{
+    grid-area: top-image;
+    height: 400px;
+    width: 600px;
+    border:#03256C;
+    border-style: solid;
+    border-width: .5rem;
+    border-radius: .5rem;
+    align-self: center;
+}
+.jester
+{
+    grid-area: bio;
+}
+.cute
+{
+    grid-area: jester;
+    height: 400px;
+    width: 600px;
+    border:royalblue;
+    border-style:solid;
+    border-radius: 0.5rem;
+    border-width: 5px;
+}
+
+ @media screen and (max-width: 450px)
+ {
+    .navbar
+    {
+        position: fixed;
+    }
+    body
+    {
+        display: grid;
+        grid-template-areas:
+        "title"
+        "navbar"
+        "img"
+        "facts"
+        "form"
+        "pop-culture"
+        "unpop-culture"
+        "cute"
+        "opinion"
+        "about"
+        "legal";
+        grid-template-columns: 1fr;
+    }
+   
+ }
